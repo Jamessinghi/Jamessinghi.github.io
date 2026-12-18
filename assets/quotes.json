@@ -1,36 +1,36 @@
 {
-  "updated_at_utc": "2026-12-18T14:40:56Z",
+  "updated_at_utc": "2026-12-18T19:29:43Z",
   "source": "twelvedata",
   "AAPL": {
-    "price": 327.02,
+    "price": 337.835,
     "prev_close": 328.73001
   },
   "MSFT": {
-    "price": 444.02,
+    "price": 451.15,
     "prev_close": 439.20001
   },
   "NVDA": {
-    "price": 136.13,
+    "price": 139.08,
     "prev_close": 137.77
   },
   "GOOGL": {
-    "price": 277.29,
+    "price": 283.055,
     "prev_close": 279.92001
   },
   "AMZN": {
-    "price": 260.08,
+    "price": 266.345,
     "prev_close": 259.42999
   },
   "TSLA": {
-    "price": 381.51,
+    "price": 388.915,
     "prev_close": 376.029999
   },
   "META": {
-    "price": 711.005,
+    "price": 713.735,
     "prev_close": 703.79999
   },
   "AMD": {
-    "price": 503.5,
+    "price": 514.09,
     "prev_close": 507.17999
   }
 }
